@@ -7,4 +7,4 @@ read -s -p USER_NAME # here user_name is the variable that takes the value from 
 echo "password::"
 read -s -p PASSWORD
 
-echo "USERNAME is: $USER_NAME PASSWORD is: $PASSWORD"
+#echo "USERNAME is: $USER_NAME PASSWORD is: $PASSWORD"
