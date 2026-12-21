@@ -1,7 +1,7 @@
 #!/bin/bash
 
-PERSON=1  #no space around =
-PERSON=2
+PERSON1=RAMESH  #no space around =
+PERSON2=SURESH
 
 echo "$PERSON1:: hi, $PERSON2. How are you?"
 echo "$PERSON2:: hello, $PERSON1. Iam good. How about you?"
