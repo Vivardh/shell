@@ -2,7 +2,7 @@
 
 PERSON1=$1  #no space around =
 PERSON2=$2
-PERSON2=$3
+PERSON3=$3
 
 echo "$PERSON1:: hi, $PERSON2. How are you?"
 echo "$PERSON2:: hello, $PERSON1. Iam good. How about you?"
